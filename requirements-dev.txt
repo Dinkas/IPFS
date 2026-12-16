@@ -1,0 +1,4 @@
+-r ipfs-node/requirements.txt
+-r uploader/requirements.txt
+pytest==9.2.0
+httpx2==2.18.0
