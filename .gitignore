@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.pytest_cache/
+data/
+uploader/uploader/photo.jpg
+uploader/uploader/photo.jpeg
+uploader/uploader/photo.png
